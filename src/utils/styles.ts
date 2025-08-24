@@ -1,5 +1,5 @@
 import type { CSSProperties } from 'react'
-import excelImage from '../assets/images/excel-image.svg'
+// import excelImage from '../assets/images/excel-image.svg'
 import type { ResourceType } from '../types'
 
 type StyleFn<T extends unknown[] = [], R = CSSProperties> = (...args: T) => R
