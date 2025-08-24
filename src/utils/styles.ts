@@ -135,7 +135,6 @@ export const styles = {
     display: 'flex',
     justifyContent: 'center',
     marginBottom: '40px',
-    border: 'solid red 2px',
   } as CSSProperties,
 
   milestoneBox: ((isSelected: boolean, progress: number) => ({
@@ -151,7 +150,6 @@ export const styles = {
     borderLeft: `4px solid ${progress === 100 ? '#107c10' : progress > 0 ? '#ff8c00' : '#d4d4d4'}`,
     transform: isSelected ? 'scale(1.02)' : 'scale(1)',
     position: 'relative',
-    border: 'solid yellow 2px',
   })) as StyleFn<[boolean, number]>,
 
   milestoneHeader: {
@@ -220,7 +218,6 @@ export const styles = {
     display: 'flex',
     flexDirection: 'column',
     gap: '15px',
-    border: 'solid blue 6px',
   } as CSSProperties,
 
   exerciseBox: ((completed: boolean) => ({
@@ -242,7 +239,6 @@ export const styles = {
     width: '30px',
     height: '2px',
     borderTop: '2px dashed #d4d4d4',
-    border: 'solid green 2px',
   } as CSSProperties,
 
   exerciseTitle: {
